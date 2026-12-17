@@ -2,4 +2,5 @@ id      = "ini"
 name    = "INI"
 version = "0.1.0"
 about   = "INI: coloring"
+mide    = "0.3.0"
 api     = 1
